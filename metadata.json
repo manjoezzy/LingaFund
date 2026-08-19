@@ -1,0 +1,8 @@
+{
+  "name": "LingaFund: Digital Cooperative WebApp",
+  "description": "A premium digital cooperative management system and online portal powered by solidarity circle tracking, general ledger digital receipts, dynamic AI forecasting, and strategic credit auditing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
